@@ -1,3 +1,9 @@
+# Release Notes v2.1.0
+
+- Retries the tunnel-notification subscription with jittered backoff instead of
+  exiting when the first subscribe fails, and stops retrying only on errors that
+  a retry cannot fix.
+
 # Release Notes v2.0.2
 
 - Builds and bundles the localproxy binary as part of the gdk build, and
